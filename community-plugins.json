@@ -44382,7 +44382,7 @@
   {
     "id": "table-csv",
     "name": "TableCSV",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Open or create CSV and TSV as tables. Filter without changing the file. Select cells for sum, average, and count. Pin last row or first column. Copy, cut, paste. Paste entire table. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/table-csv"
   },
@@ -46265,7 +46265,7 @@
   {
     "id": "k-tech-heading-jump-fix",
     "name": "Heading Jump Fix",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Auto-correct scroll after outline, search, wikilink, heading, and block-reference jumps from click or keyboard, including Reading view. Unfolds folded headings at the jump target. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-heading-jump-fix"
   },
@@ -46748,7 +46748,7 @@
   {
     "id": "k-tech-update-guard",
     "name": "K-Tech Update Guard",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Check community plugin and theme updates on demand, then install only the ones you select. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/k-tech-update-guard"
   },
@@ -48470,7 +48470,7 @@
   {
     "id": "copy-guard",
     "name": "CopyGuard",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Find sync-conflict copies, empty files, empty folders, and leftover temp files. Compare with the original (name-only if bytes match). Restore from the Trash Box. Two-step delete. Does not merge - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/copy-guard"
   },
@@ -49562,7 +49562,7 @@
   {
     "id": "tidy-paste",
     "name": "TidyPaste",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Clean text pasted from Word, a web selection, or a PDF copy into readable Markdown. Keeps headings, lists, and marker colors as six-color highlights. Does not open office or PDF files. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/tidy-paste"
   },
@@ -53510,7 +53510,7 @@
   {
     "id": "k-tech-vault-atlas",
     "name": "K-Tech Vault Atlas",
-    "author": "k-tech-studio",
+    "author": "K-Tech Lab",
     "description": "Scan folder and hub (MOC) layout. Spot gaps, toggle hubs, fix parent and entry links, see notes missing from a hub list. Protect hand-written hubs. Deep Scan when structure changes. Offline. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "crossbeat461-a11y/K-Tech-Vault-Atlas"
   },
